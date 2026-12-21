@@ -9,10 +9,15 @@ import Link from "next/link";
 
 // ✏️ CHANGE THIS QUOTE EVERY WEEK
 const WEEKLY_QUOTE = {
-  text: `QUIET MINDS IS GROWING!
+  text: `QUIET MINDS NEEDS YOUR SUPPORT!
 
-We're looking forward to connecting with technically skilled and creative students who are interested in building, experimenting and learning together.`,
-  author: "QUIET MINDS",
+Due to a shortage of team members, keeping the website running has become difficult, and it may have to shut down soon.
+
+We're looking for students who can help  maintain the website. 
+
+If you want to help keep it going, please fill out the form below.`,
+  author: "TEAM QUIET MINDS",
+  link: "https://docs.google.com/forms/d/e/1FAIpQLSegoup2bQxcf1Hmc1EKh3uVjjHhBKoPgcPjFCe1Y0Eu9WYaGA/viewform?usp=publish-editor",
 };
 
 const recentUploads = [
@@ -65,13 +70,24 @@ export default function Home() {
             A THOUGHT FOR THIS WEEK ✦
           </span>
 
-         <h1 className="mx-auto mt-5 max-w-3xl text-xl font-black leading-tight tracking-tight sm:text-3xl lg:text-4xl">
-            “{WEEKLY_QUOTE.text}”
+
+          <h1 className="mx-auto mt-5 max-w-3xl text-xl font-black leading-tight tracking-tight sm:text-3xl lg:text-4xl whitespace-pre-line">
+            {WEEKLY_QUOTE.text}
           </h1>
+
+          <a
+            href={WEEKLY_QUOTE.link}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-6 inline-block rounded-xl border-2 border-[#292333] bg-white px-6 py-3 text-sm font-black shadow-[4px_4px_0_#292333] transition hover:translate-y-[-2px] hover:shadow-[6px_6px_0_#292333]"
+          >
+            HELP KEEP QUIET MINDS ALIVE — FILL OUT THE FORM ↗
+          </a>
 
           <p className="mt-4 text-sm font-bold tracking-wide sm:text-base">
             — {WEEKLY_QUOTE.author}
           </p>
+
         </div>
       </section>
 
